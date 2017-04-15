@@ -152,8 +152,7 @@ A sample request body might look like this:
   "recipient":"arcbpc@mail.umkc.edu",
   "recipientID": 1,
   "subject": "Blarg",
-  "messageBody": "This is a BUNCH of text for no good reason.",
-  "processedMessage": "This is still just a BUNCH of text for no good reason"
+  "messageBody": "This is a BUNCH of text for no good reason."
 }
 ```
 

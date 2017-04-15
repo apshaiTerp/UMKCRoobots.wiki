@@ -21,12 +21,14 @@ The message body has the JSON format of:
 Right now, both fields have to have a value, but I don't actually validate against the password yet.
 
 Here's an example user:
-```    { "userID": NumberLong(1),
+```    
+    { "userID": NumberLong(1),
       "userName": "apshaiterp",
       "firstName": "Adam",
       "lastName": "Carter",
       "emailAddress": "arcbpc@mail.umkc.edu"
-    }```
+    }
+```
 
 ## /inbox
 
@@ -38,11 +40,14 @@ This is the main endpoint for getting all user Emails.  GET is the only supporte
 * limit (Optional) - The number of emails to return.  20 by default
 
 This command is pretty straight forward:
-```   http://70.94.39.41:8080/inbox/id=<userID>
-   http://70.94.39.41:8080/inbox/id=<userID>&limit=10```
+```
+   http://70.94.39.41:8080/inbox/id=<userID>
+   http://70.94.39.41:8080/inbox/id=<userID>&limit=10
+```
 
 This will retrieve a list of header data for all emails in a user's inbox.  The resulting JSON should look like this:
-```    {
+```
+    {
       "inboxList": [
         {
           "emailID": 2,
@@ -57,7 +62,8 @@ This will retrieve a list of header data for all emails in a user's inbox.  The 
           "subject": "Test Email"
         }
       ]
-    }```
+    }
+```
 
 ## /outbox
 
@@ -69,11 +75,14 @@ This is the main endpoint for getting all user-sent emails  Not sure we need thi
 * limit (Optional) - The number of emails to return.  20 by default
 
 This command is pretty straight forward:
-```   http://70.94.39.41:8080/outbox/id=<userID>
-   http://70.94.39.41:8080/outbox/id=<userID>&limit=10```
+```
+   http://70.94.39.41:8080/outbox/id=<userID>
+   http://70.94.39.41:8080/outbox/id=<userID>&limit=10
+```
 
 This will retrieve a list of header data for all emails in a user's inbox.  The resulting JSON should look like this:
-```    {
+```
+    {
       "outboxList": [
         {
           "emailID": 4,
@@ -88,7 +97,8 @@ This will retrieve a list of header data for all emails in a user's inbox.  The 
           "subject": "Test Email"
         }
       ]
-    }```
+    }
+```
 
 ## /email
 

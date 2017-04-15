@@ -50,7 +50,7 @@ This command is pretty straight forward:
    http://70.94.39.41:8080/inbox?id=<userID>&limit=10
 ```
 
-This will retrieve a list of header data for all emails in a user's inbox.  The resulting JSON should look like this:
+This will retrieve a list of header data for all emails in a user's inbox.  The content returned is sorted from newest to oldest (based on dateSent).  The resulting JSON should look like this:
 ```
     {
       "inboxList": [
@@ -85,7 +85,7 @@ This command is pretty straight forward:
    http://70.94.39.41:8080/outbox?id=<userID>&limit=10
 ```
 
-This will retrieve a list of header data for all emails in a user's inbox.  The resulting JSON should look like this:
+This will retrieve a list of header data for all emails in a user's inbox.  The content returned is sorted from newest to oldest (based on dateSent).  The resulting JSON should look like this:
 ```
     {
       "outboxList": [

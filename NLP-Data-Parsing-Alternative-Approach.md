@@ -9,7 +9,7 @@ However, there are some neat python packages that can be used to process NLP dat
 Some examples : [NLTK](http://www.nltk.org/), [spaCy](https://spacy.io/) 
 
 Here, a simple data parse is performed by Parser Package.
-The following shows a similar output got from Python as the one from the REST API.
+The following shows a similar JSON output got from Python as the one from the REST API.
 
 ```
 [

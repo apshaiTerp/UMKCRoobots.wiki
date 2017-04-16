@@ -121,17 +121,51 @@ This command is also pretty straight forward:
 A full response looks something like this:
 ```
 {
-  "emailID": 2,
-  "sender": "someone@nodomain.com",
-  "senderID": -1,
+  "emailID": 6,
+  "sender": "bjctgc@mail.umkc.edu",
+  "senderID": 3,
   "recipient": "arcbpc@mail.umkc.edu",
   "recipientID": 1,
-  "subject": "Blarg",
-  "dateSent": 1492214938617,
-  "messageBody": "This is a BUNCH of text for no good reason.",
-  "processedMessage": "This is still just a BUNCH of text for no good reason"
-}
-```
+  "subject": "Let's Get Together, Yeah Yeah Yeah",
+  "dateSent": 1492304702672,
+  "messageBody": "I would like to meet with you tomorrow. If that does not work for you, I can stop by 4/17/2016 at 5pm.\n\nI can also talk with you over the phone this afternoon.",
+  "processedMessage": "I would like to meet with you <a href=\"#\" style=\"text-decoration:none;display:block,inline;\"><span style=\"white-space:nowrap\" onclick=\"mycalendarfunc(4)\">tomorrow</span></a>. If that does not work for you, I can stop by <a href=\"#\" style=\"text-decoration:none;display:block,inline;\"><span style=\"white-space:nowrap\" onclick=\"mycalendarfunc(5)\">4/17/2016 at 5pm</span></a>.\n\nI can also talk with you over the phone <a href=\"#\" style=\"text-decoration:none;display:block,inline;\"><span style=\"white-space:nowrap\" onclick=\"mycalendarfunc(6)\">this afternoon</span></a>.",
+  "calHints": [
+    {
+      "eventID": 4,
+      "origEmailID": 6,
+      "hostUserID": 1,
+      "date": "2017-04-16",
+      "time": "20:00:00",
+      "meetWithName": "Capps, Bill",
+      "meetWithAddress": "bjctgc@mail.umkc.edu",
+      "subject": "Let's Get Together, Yeah Yeah Yeah",
+      "eventNotes": ""
+    },
+    {
+      "eventID": 5,
+      "origEmailID": 6,
+      "hostUserID": 1,
+      "date": "2016-04-17",
+      "time": "17:00:00",
+      "meetWithName": "Capps, Bill",
+      "meetWithAddress": "bjctgc@mail.umkc.edu",
+      "subject": "Let's Get Together, Yeah Yeah Yeah",
+      "eventNotes": ""
+    },
+    {
+      "eventID": 6,
+      "origEmailID": 6,
+      "hostUserID": 1,
+      "date": "2017-04-15",
+      "time": "12:00:00",
+      "meetWithName": "Capps, Bill",
+      "meetWithAddress": "bjctgc@mail.umkc.edu",
+      "subject": "Let's Get Together, Yeah Yeah Yeah",
+      "eventNotes": ""
+    }
+  ]
+}```
 
 ### POST Request
 

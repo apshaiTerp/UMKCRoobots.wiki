@@ -165,7 +165,8 @@ A full response looks something like this:
       "eventNotes": ""
     }
   ]
-}```
+}
+```
 
 ### POST Request
 

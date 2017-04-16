@@ -195,3 +195,62 @@ A sample request body might look like this:
 
 In format this is almost identical to the POST, except the only required (and used) field is emailID.  The email containing that emailID will then be deleted.
 
+## /calhint
+
+This is one of two endpoints to support our discovered events.  Those under the hint section here are the same as reported under the email object.  Essentially, items that are still hints are meetings that could be recommended so that they can be scheduled.  This endpoint only supports the GET operation.
+
+### GET params
+
+This command is as follows:
+```
+   http://70.94.39.41:8080/calhint?id=<eventID>
+```
+
+An example return JSON is as follows:
+```
+{
+  "eventID": 7,
+  "origEmailID": 7,
+  "hostUserID": 1,
+  "date": "2017-04-16",
+  "time": "20:30:00",
+  "meetWithName": "Capps, Bill",
+  "meetWithAddress": "bjctgc@mail.umkc.edu",
+  "subject": "Let's Get Together, Yeah Yeah Yeah",
+  "eventNotes": ""
+}
+```
+
+## /calevent
+
+This is the second of two endpoints to support our discovered events.  Those under the event section here are activities that have been booked.  The format of the object is identical, though some values may change based on user feedback.  At this time, we do not purge the event from /calhist, so the potential exists that we could create duplicates.
+
+### params
+
+There are two parameters, and you should not use both at the same time.
+* eventid - A specific calendar event we want to find
+* userid - This will return all scheduled events for a given user
+
+This command is as follows:
+```
+   http://70.94.39.41:8080/calevent?eventid=<eventID>
+   http://70.94.39.41:8080/calevent?userid=<userID>
+```
+
+An example return JSON is as follows:
+```
+{
+  "eventID": 7,
+  "origEmailID": 7,
+  "hostUserID": 1,
+  "date": "2017-04-16",
+  "time": "20:30:00",
+  "meetWithName": "Capps, Bill",
+  "meetWithAddress": "bjctgc@mail.umkc.edu",
+  "subject": "Let's Get Together, Yeah Yeah Yeah",
+  "eventNotes": ""
+}
+```
+
+
+

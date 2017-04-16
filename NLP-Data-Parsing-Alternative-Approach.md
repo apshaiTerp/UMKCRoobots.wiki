@@ -6,7 +6,7 @@ This is a brief description on using Python Parser Package to process NLP Data.
 
 We have tried different ways of tackling the NLP data parsing part and decided to use Natty Engine in Java in the end.
 However, there are some neat python packages that can be used to process NLP data as well!
-[NLTK](http://www.nltk.org/), [spaCy](https://spacy.io/) 
+Some example:[NLTK](http://www.nltk.org/), [spaCy](https://spacy.io/) 
 
 Here, a simple data parse is performed by Parser Package.
 The following shows a similar output got from Python as the one from the REST API.

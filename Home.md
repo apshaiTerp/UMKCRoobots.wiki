@@ -1,6 +1,12 @@
 Welcome to the UMKCRoobots wiki!
 
-I put up some information about the REST API [here](https://github.com/apshaiTerp/UMKCRoobots/wiki/REST-API).
+Please refer to the project README for an overview of the project.
 
-Feel free to try it out, or ask me to change something.  Nothing is set in stone yet.
+Documentation about the REST API exists [here](https://github.com/apshaiTerp/UMKCRoobots/wiki/REST-API).
+
+Discussion of an alternative Python approach to the NLP work exists [here](https://github.com/apshaiTerp/UMKCRoobots/wiki/NLP-Data-Parsing-Alternative-Approach).
+
+NLP Parsing used for this application is documented at the following links:
+[https://github.com/joestelmach/natty](https://github.com/joestelmach/natty)
+[http://natty.joestelmach.com](http://natty.joestelmach.com)
 

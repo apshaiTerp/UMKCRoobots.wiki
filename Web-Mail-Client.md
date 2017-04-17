@@ -1,0 +1,3 @@
+The front end is designed and developed as a standard asp.net MVC app. We authorize access to the Roobot web application using OAuth 2.0 and Azure Active Directory. The application uses C# for server side components and a combination of HTML/CSS/JQuery for front end components. 
+
+The only thing to note is that Javascript calls the rest service to get the event information and this is not allowed intrinsically because of the fact that a client cannot request JSON from an external domain. In order to make this work, we could have used JSONP. We decided to modify the web server header to allow Access-Control-Allow-Origin.
